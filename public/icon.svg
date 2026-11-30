@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="55%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#292524" />
+      <stop offset="100%" stop-color="#141210" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed rounded badge -->
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+
+  <!-- Subtle staff lines -->
+  <g stroke="#44403C" stroke-width="4" opacity="0.55">
+    <line x1="64" y1="154" x2="448" y2="154" />
+    <line x1="64" y1="204" x2="448" y2="204" />
+    <line x1="64" y1="254" x2="448" y2="254" />
+    <line x1="64" y1="304" x2="448" y2="304" />
+    <line x1="64" y1="354" x2="448" y2="354" />
+  </g>
+
+  <!-- Stylized Alto Saxophone Silhouette -->
+  <path
+    d="M150 112 L198 112 C210 112 220 122 222 136 L252 316 C256 340 278 352 296 344 C312 337 320 318 318 294 L314 252 L378 242 C384 282 376 340 344 378 C312 414 256 418 220 392 C192 372 184 342 178 308 L152 152 L116 142 C108 140 104 132 106 124 C108 116 116 112 124 112 Z"
+    fill="url(#brass)"
+  />
+
+  <!-- Bell Rim Highlight -->
+  <ellipse cx="346" cy="247" rx="36" ry="12" transform="rotate(-9 346 247)" fill="#FEF3C7" />
+
+  <!-- Saxophone Key Pearls -->
+  <g fill="#FEF3C7">
+    <circle cx="195" cy="194" r="11" />
+    <circle cx="201" cy="230" r="11" />
+    <circle cx="207" cy="266" r="11" />
+    <circle cx="215" cy="306" r="11" />
+  </g>
+
+  <!-- Accent Eighth Note -->
+  <g fill="#FDE68A">
+    <ellipse cx="352" cy="176" rx="20" ry="14" transform="rotate(-18 352 176)" />
+    <rect x="366" y="102" width="10" height="72" rx="4" />
+    <path d="M366 102 C394 112 408 130 402 154 C394 138 382 128 366 124 Z" />
+  </g>
+</svg>
