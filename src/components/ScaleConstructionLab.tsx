@@ -321,7 +321,9 @@ export const ScaleConstructionLab: React.FC<ScaleConstructionLabProps> = ({
             ))}
           </div>
           <span className="text-xs text-stone-500">
-            1½T = salto característico de 2ª aumentada (3 semitonos)
+            {harmonicDef.intervalSteps.includes('1½T')
+              ? '1½T = salto característico de 2ª aumentada (3 semitonos)'
+              : 'T = 1 tono (2 semitonos) · ½T = 1 semitono'}
           </span>
         </div>
       </section>

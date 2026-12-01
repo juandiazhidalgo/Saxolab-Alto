@@ -468,7 +468,7 @@ export default function App() {
                         ? 'Selecciona la familia pentatónica (11 escalas)'
                         : builderMode === 'melodics'
                         ? 'Selecciona el modo de la escala melódica (7 modos)'
-                        : 'Selecciona escala armónica, natural o sus modos (9 escalas)'}
+                        : 'Selecciona escala armónica, natural o sus modos (10 escalas)'}
                     </span>
 
                     <div className="flex items-center gap-2">

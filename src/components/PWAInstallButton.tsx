@@ -86,7 +86,10 @@ export const PWAInstallButton: React.FC = () => {
                 </p>
                 <ul className="list-disc list-inside space-y-1.5 text-stone-800">
                   <li>
-                    <strong>Chrome / Edge (escritorio o Android):</strong> abre la app en su propia pestaña y pulsa el icono de instalación en la barra de direcciones o el menú <strong>Instalar SaxoLab Alto</strong>.
+                    <strong>Tablet o móvil Android (Chrome):</strong> asegúrate de abrir la URL pública desplegada directamente en <strong>Google Chrome</strong> (no dentro de Gmail o del editor), toca el menú <strong>⋮</strong> y pulsa <strong>Instalar aplicación</strong>.
+                  </li>
+                  <li>
+                    <strong>Ordenador (Chrome / Edge):</strong> pulsa el icono de instalación en la barra de direcciones o el menú <strong>Instalar SaxoLab Alto</strong>.
                   </li>
                   <li>
                     <strong>iPhone / iPad (Safari):</strong> pulsa <strong>Compartir</strong> y luego <strong>Añadir a pantalla de inicio</strong>.

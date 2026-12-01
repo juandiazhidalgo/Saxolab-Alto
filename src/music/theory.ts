@@ -62,8 +62,9 @@ export interface MelodicModeDefinition {
 }
 
 export type HarmonicScaleId =
-  | 'harmonic_minor'
+  | 'natural_major'
   | 'natural_minor'
+  | 'harmonic_minor'
   | 'harmonic_major'
   | 'phrygian_dominant'
   | 'dorian_sharp4'
@@ -542,6 +543,18 @@ export const HARMONIC_NATURAL_SCALES: HarmonicScaleDefinition[] = [
     alteredLabel: '♭3, ♭6',
   },
   {
+    id: 'natural_major',
+    name: 'Mayor Natural (Jónica)',
+    subtitle: 'Escala mayor diatónica base · 1 2 3 4 5 6 7',
+    semitones: [0, 2, 4, 5, 7, 9, 11],
+    degrees: ['1', '2', '3', '4', '5', '6', '7'],
+    intervalSteps: ['T', 'T', '½T', 'T', 'T', 'T', '½T'],
+    chordFit: 'Maj7 / Maj6 / Maj9',
+    description:
+      'Escala mayor natural o modo Jónico sin alteraciones (T · T · ½T · T · T · T · ½T). Sirve como referencia base para construir todas las demás escalas.',
+    alteredLabel: 'Ninguna (base)',
+  },
+  {
     id: 'natural_minor',
     name: 'Menor Natural (Eólica)',
     subtitle: 'Escala menor pura · 3➔♭3, 6➔♭6, 7➔♭7',
@@ -550,7 +563,7 @@ export const HARMONIC_NATURAL_SCALES: HarmonicScaleDefinition[] = [
     intervalSteps: ['T', '½T', 'T', 'T', '½T', 'T', 'T'],
     chordFit: 'm7 / m(♭13)',
     description:
-      'Relativa menor natural de la escala Mayor. Rebaja los grados 3º, 6º y 7º un semitono respecto a la escala Mayor.',
+      'Relativa menor natural de la escala Mayor. Rebaja los grados 3º, 6º y 7º un semitono respecto a la escala Mayor natural.',
     alteredLabel: '♭3, ♭6, ♭7',
   },
   {
