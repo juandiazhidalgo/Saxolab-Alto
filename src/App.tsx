@@ -16,6 +16,7 @@ import { ScaleConstructionLab } from './components/ScaleConstructionLab';
 import { StaffNotation } from './components/StaffNotation';
 import { TwelveKeysMatrix } from './components/TwelveKeysMatrix';
 import { saxAudio } from './music/audio';
+import { Analytics } from '@vercel/analytics/react';
 import {
   HARMONIC_NATURAL_SCALES,
   HarmonicScaleId,
@@ -753,6 +754,7 @@ export default function App() {
       </footer>
 
       <OfflineIndicator />
+      <Analytics />
     </div>
   );
 }
